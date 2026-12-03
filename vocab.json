@@ -118,6 +118,32 @@
         "dateCoined":"2026"
     },
     {
+        "word":"Trumptard",
+        "partOfSpeech":"noun",
+        "syllables":["trump","tard"],
+        "pronunciation":"/ˈtrʌmp.tɑːrd/",
+        "definition":"Portmanteau of (Donald) Trump and retard.",
+        "usage":"derogatory",
+        "examples":["You'll probably find some Trumptards in right-wing comment sections."],
+        "notes":"",
+        "related":[],
+        "tags":["derogatory","informal"],
+        "dateCoined":"December 2026"
+    },
+    {
+        "word":"zeitgeisted",
+        "partOfSpeech":"adjective",
+        "syllables":["teit","geis","ted"],
+        "pronunciation":"/ˈzaɪtˌɡaɪstɪd/",
+        "definition":"Prevailing in the current cultural zeitgeist.",
+        "usage":"formal",
+        "examples":["A puff jacket and torn jeans are some of the most zeitgeisted articles of clothing a person can wear."],
+        "notes":"",
+        "related":["cultural antithesist"],
+        "tags":["formal"],
+        "dateCoined":"December 2026"
+    },
+    {
         "word":"",
         "partOfSpeech":"",
         "syllables":[],
