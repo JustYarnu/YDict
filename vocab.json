@@ -144,6 +144,19 @@
         "dateCoined":"December 2026"
     },
     {
+        "word":"quoil",
+        "partOfSpeech":"Noun",
+        "syllables":["qu","oil"],
+        "pronunciation":"/kwɔɪl/",
+        "definition":"Repeated slurring of words as caused by a persistent cognitive dissonance between the brain and mouth.",
+        "usage":"formal",
+        "examples":["I couldn't understand a single thing he said. Must be a bad cause of quoil"],
+        "notes":"",
+        "related":[],
+        "tags":["formal"],
+        "dateCoined":"December 20th, 2026"
+    },
+    {
         "word":"",
         "partOfSpeech":"",
         "syllables":[],
